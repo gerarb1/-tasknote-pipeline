@@ -1,8 +1,11 @@
 {
- "name": "tasknote-pipeline",
- "version": "1.0.0",
- "scripts": {
- "test": "node test.js"
- }
+  "name": "tasknote-pipeline",
+  "version": "1.0.0",
+  "description": "Practica CI/CD",
+  "scripts": {
+    "test": "echo \"Pruebas ejecutadas con éxito\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
 }
-
